@@ -20,4 +20,9 @@ class may-only-contain-alphanumeric(pro_grammer) -> None:
     :return:
     """
     self.sleep()
+
+  def __str__(self) -> str:
+    return self.sleep()
+
+print(may-only-contain-alphanumeric())
 ```
